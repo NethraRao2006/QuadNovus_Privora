@@ -229,7 +229,7 @@
 2026-11-20 15:57:00 admin=staff_4 GET /api/users/user_376 rows=1
 2026-11-17 16:51:00 admin=staff_3 GET /api/users/user_027 rows=1
 2026-11-24 15:51:00 admin=staff_1 GET /api/users/user_032 rows=1
-2026-11-13 09:50:00 admin=staff_4 GET /api/users/user_402 rows=1
+2026-11-13 09:50:00 admin=staff_4 GET /api/users/[REDACTED] rows=1
 2026-11-03 09:58:00 admin=staff_2 GET /api/users/user_210 rows=1
 2026-11-15 12:55:00 admin=staff_4 GET /api/users/user_314 rows=1
 2026-11-08 09:34:00 admin=staff_4 GET /api/users/user_127 rows=1

@@ -850,11 +850,11 @@
 2026-04-20 10:00:00 INFO order_created order=850 user=user_400 name=Sneha Bhat phone=+91 99999 10400 total=799 address=55, 5th Cross, Belagavi
 2026-09-04 10:00:00 INFO order_created order=851 user=user_400 name=Sneha Bhat phone=+91 99999 10400 total=1299 address=55, 5th Cross, Belagavi
 2026-05-24 10:00:00 INFO order_created order=852 user=user_400 name=Sneha Bhat phone=+91 99999 10400 total=599 address=55, 5th Cross, Belagavi
-2026-01-24 10:00:00 INFO order_created order=853 user=user_402 name=Ananya Kulkarni phone=+91 99999 12402 total=349 address=12, 4th Cross, Hubballi
-2026-03-15 10:00:00 INFO order_created order=854 user=user_402 name=Ananya Kulkarni phone=+91 99999 12402 total=799 address=12, 4th Cross, Hubballi
-2026-11-06 10:00:00 INFO order_created order=855 user=user_402 name=Ananya Kulkarni phone=+91 99999 12402 total=1149 address=12, 4th Cross, Hubballi
-2026-10-09 10:00:00 INFO order_created order=856 user=user_402 name=Ananya Kulkarni phone=+91 99999 12402 total=449 address=12, 4th Cross, Hubballi
-2026-06-28 10:00:00 INFO order_created order=857 user=user_402 name=Ananya Kulkarni phone=+91 99999 12402 total=399 address=12, 4th Cross, Hubballi
+2026-01-24 10:00:00 INFO order_created order=853 user=[REDACTED] name=[REDACTED] phone=[REDACTED] total=349 address=[REDACTED]
+2026-03-15 10:00:00 INFO order_created order=854 user=[REDACTED] name=[REDACTED] phone=[REDACTED] total=799 address=[REDACTED]
+2026-11-06 10:00:00 INFO order_created order=855 user=[REDACTED] name=[REDACTED] phone=[REDACTED] total=1149 address=[REDACTED]
+2026-10-09 10:00:00 INFO order_created order=856 user=[REDACTED] name=[REDACTED] phone=[REDACTED] total=449 address=[REDACTED]
+2026-06-28 10:00:00 INFO order_created order=857 user=[REDACTED] name=[REDACTED] phone=[REDACTED] total=399 address=[REDACTED]
 2026-06-26 10:00:00 INFO order_created order=858 user=user_403 name=Meera Kamat phone=+91 99999 10403 total=1149 address=62, 2nd Cross, Belagavi
 2026-04-02 10:00:00 INFO order_created order=859 user=user_404 name=Aditya Reddy phone=+91 99999 10404 total=1149 address=18, 4th Cross, Hubballi
 2026-11-02 10:00:00 INFO order_created order=860 user=user_404 name=Aditya Reddy phone=+91 99999 10404 total=1149 address=18, 4th Cross, Hubballi
@@ -1180,8 +1180,8 @@
 2026-10-08 12:30:00 INFO ticket_opened ticket=143 user=user_391 email=divya.rao391@example.com msg="Please deliver early, my son is unwell."
 2026-07-19 12:30:00 INFO ticket_opened ticket=144 user=user_394 email=meera.verma394@example.com msg="Change my delivery address to 25, 2nd Cross, Belagavi."
 2026-05-24 12:30:00 INFO ticket_opened ticket=145 user=user_395 email=rahul.joshi395@example.com msg="Wrong size delivered. My address is 10, 3rd Cross, Hubballi, please re-send."
-2026-01-28 12:30:00 INFO ticket_opened ticket=146 user=user_402 email=ananya.kulkarni402@example.com msg="Please deliver early, my son is unwell."
-2026-03-06 12:30:00 INFO ticket_opened ticket=147 user=user_402 email=ananya.kulkarni402@example.com msg="Refund not received for order. My email is ananya.kulkarni402@example.com."
+2026-01-28 12:30:00 INFO ticket_opened ticket=146 user=[REDACTED] email=[REDACTED] msg="Please deliver early, my son is unwell."
+2026-03-06 12:30:00 INFO ticket_opened ticket=147 user=[REDACTED] email=[REDACTED] msg="Refund not received for order. My email is [REDACTED]."
 2026-08-25 12:30:00 INFO ticket_opened ticket=148 user=user_404 email=aditya.reddy404@example.com msg="My order has not arrived. Please call me on 9999910404."
 2026-03-05 12:30:00 INFO ticket_opened ticket=149 user=user_406 email=priya.nair406@example.com msg="App crashed while paying. My phone is 9999910406."
 2026-05-07 12:30:00 INFO ticket_opened ticket=150 user=user_407 email=farhan.naik407@example.com msg="My order has not arrived. Please call me on 9999910407."
@@ -1286,4 +1286,4 @@
 2026-10-24 09:36:11 WARN login_failed user=user_116 ip=10.177.123.40 phone=099999-10116
 2026-02-28 09:03:11 WARN login_failed user=user_154 ip=10.30.118.232 phone=099999-10154
 2026-05-15 09:02:11 WARN login_failed user=user_334 ip=10.159.182.164 phone=099999-10334
-2026-03-16 09:55:11 WARN login_failed user=user_402 ip=10.142.124.23 phone=099999-12402
+2026-03-16 09:55:11 WARN login_failed user=[REDACTED] ip=10.142.124.23 phone=[REDACTED]
